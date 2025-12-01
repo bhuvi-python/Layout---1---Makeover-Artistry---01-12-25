@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Details</title>
+
+    <!-- FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="client.css">
+</head>
+<style>
+    body {
+    margin: 0;
+    background: #E6D7E4;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* MAIN SECTION BOX */
+.client-section {
+    width: 90%;
+    max-width: 1200px;
+    background: white;
+    margin: 0 auto;
+    padding: 30px 40px;
+    border-radius: 8px;
+}
+
+/* BACK BUTTON */
+.back-btn {
+    color: #000;
+    text-decoration: none;
+    font-size: 35px;
+}
+
+.page-layout {
+    display: grid;
+    grid-template-columns: 1.6fr 0.9fr;
+    gap: 40px;
+    margin-top: 15px;
+}
+
+/* LEFT FORM AREA */
+.form-area h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.sub-text {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.login-box {
+    background: rgb(217, 217, 217);
+    padding: 10px;
+    border-radius: 4px;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.login-box a {
+    
+    font-weight: 600;
+}
+
+/* FORM INPUTS */
+label {
+    display: block;
+    margin: 12px 0 5px;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    outline: none;
+    background: #fff;
+}
+
+textarea {
+    height: 90px;
+    resize: none;
+}
+
+/* PHONE FIELD (SELECT + INPUT) */
+.phone-row {
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    gap: 10px;
+}
+
+/* RIGHT BOX */
+.booking-box {
+    background: #fafafa;
+    border-left: 2px solid #ddd;
+    padding: 20px;
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+.booking-box h3 {
+    margin-top: 0;
+    font-size: 23px;
+}
+
+.pkg-title {
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.note {
+    font-size: 20px;
+    color: #555;
+}
+
+/* BOOK BUTTON */
+.book-btn {
+    width: 300px;
+    padding: 20px;
+    background: #7b83eb;
+    color: white;
+    border: none;
+    font-size: 20px;
+    border-radius: 4px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.book-btn:hover {
+    opacity: 0.9;
+}
+
+    </style>
+
+<body>
+
+<!-- ======== HEADER SPACE ======== -->
+<div style="height:90px;"></div>
+
+<section class="client-section">
+
+    <a href="#" class="back-btn">‹ Back</a>
+
+    <div class="page-layout">
+
+        <!-- LEFT SIDE FORM -->
+        <div class="form-area">
+
+            <h2>Client Details</h2>
+            <hr>
+
+            <div class="sub-text">Tell Us A Bit About Yourself</div>
+
+            <div class="login-box">
+                Already Have An Account? <a href="#">Log In</a> For Faster Booking.
+            </div>
+
+            <label>Name *</label>
+            <input type="text">
+
+            <label>Email *</label>
+            <input type="email">
+
+            <label>Phone Number *</label>
+            <div class="phone-row">
+                <select>
+                    <option>+91</option>
+                    <option>+1</option>
+                    <option>+44</option>
+                </select>
+                <input type="text" class="phone-input">
+            </div>
+
+            <label>Street *</label>
+            <input type="text">
+
+            <label>Apt. / Floor No.</label>
+            <input type="text">
+
+            <label>City *</label>
+            <input type="text">
+
+            <label>State</label>
+            <input type="text">
+
+            <label>Add Your Message</label>
+            <textarea></textarea>
+
+        </div>
+
+        <!-- RIGHT SIDE BOOKING DETAILS -->
+        <div class="booking-box">
+           
+
+            <h3>Booking Details</h3>
+             <hr>
+
+            <p class="pkg-title">Bridal Makeup Luxury Package</p>
+            <p>Rs 25000 Negotiable</p>
+
+            
+
+            <p><b>12 May 2025 At 2:30 Am</b></p>
+            <p>Client's Place<br>Admin<br>8 Hr</p>
+
+            <hr>
+
+            <p><b>Payment Details</b></p>
+            <p>Rs 25000 Negotiable</p>
+
+            <hr>
+
+            <p class="note">
+                By Completing Your Booking, You Agree To Receive Related SMS Notifications.
+            </p>
+
+            <button class="book-btn">Book Now</button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ======== FOOTER SPACE ======== -->
+<div style="height:120px;"></div>
+
+</body>
+</html>

@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website- contact us</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+       <!-- Google Font Roboto -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap CSS (5.x) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+     
+    <style>
+        :root {
+            --purple: #583150;
+            --pink: #E877CF;
+            --sky: #7BD3E6;
+            --page-bg: #E8D5E8;
+            --text-dark: #222;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: var(--page-bg);
+            color: var(--text-dark);
+        }
+
+         
+
+        a {
+            text-decoration: none;
+            color:white;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        /* HEADER */
+        /* HEADER */
+header {
+    background: var(--purple);
+    color: #fff;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    padding: 15px 0;
+}
+
+/* LOGO */
+.logo-img {
+    height: 130px;
+    width: auto;
+}
+
+/* NAVIGATION */
+nav {
+    margin-left: 40px;
+    display: flex;
+    gap: 40px;
+}
+
+nav a {
+    color: #fff;
+    font-size: 22px;
+    font-weight: 600;
+    padding: 10px 5px;
+}
+
+/* RIGHT SECTION */
+.header-right {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+/* SEARCH BOX */
+.search-box {
+    position: relative;
+}
+
+.search-box input {
+    width: 350px;
+    height: 50px;
+    padding: 12px 50px 12px 20px;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+    font-size: 18px;
+    background: #e2e2e2;
+    color: #555;
+}
+
+.search-box input::placeholder {
+    color: #7c7c7c;
+    font-size: 18px;
+    opacity: 0.8;
+}
+
+/* SEARCH ICON INSIDE INPUT */
+.search-icon {
+    position: absolute;
+    right: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 22px;
+    color: #666;
+}
+
+/* PROFILE ICON FIXED */
+.profile-icon {
+    width: 38px;
+    height: 38px;
+    background: #fff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--purple);
+    font-size: 22px;
+}
+
+
+/* Page Background */
+.contact-section {
+    background-color: #E6D7E4;
+    font-family: "Roboto", sans-serif;
+    padding: 40px 60px;
+}
+
+/* Title */
+.contact-title {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+/* Pink Contact Info Box */
+.contact-info-box {
+    background-color: #E877CF;
+    padding: 30px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.contact-col h3 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.contact-col p {
+    font-size: 20px;
+    line-height: 2;
+    margin: 8px 0;
+}
+
+.contact-col i {
+    margin-right: 8px;
+}
+ 
+.social-icons i {
+    font-size: 35px;
+    margin-right: 25px;
+    color: #000000; /* BLACK */
+    cursor: pointer;
+}
+
+
+/* Reach Us Title */
+.reach-title {
+    text-align: center;
+    font-size: 26px;
+    font-weight: 600;
+    margin: 40px 0 25px;
+}
+
+/* Reach Section */
+.reach-section {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+/* Form */
+.reach-form {
+    width: 50%;
+}
+
+.reach-form label {
+    display: block;
+    font-size: 25px;
+    margin-top: 18px;
+}
+
+.underline-input {
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #000;
+    padding: 8px 0;
+    background: transparent;
+    outline: none;
+    font-size: 25px;
+}
+
+/* Send Button */
+.send-btn {
+    margin-top: 25px;
+    padding: 10px 35px;
+    background: #8FA7FF;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* Map Box */
+.map-box iframe
+ {
+    width: 580px;
+    height: 300px;
+    border-radius: 6px;
+    object-fit: cover;
+}
+
+/* Two column row */
+.row {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.col {
+    width: 48%;
+}
+ /* FOOTER */
+        footer {
+            background: var(--purple);
+            color: #fff;
+            padding: 40px 0 20px;
+            margin-top: 20px;
+        }
+
+        .footer-top {
+            display: grid;
+            grid-template-columns: 1.1fr 1.1fr 1.1fr 1.4fr;
+            gap: 45px;
+            margin-bottom: 25px;
+        }
+
+        .footer-column h4 {
+            font-size: 30px;
+            margin-bottom: 14px;
+        }
+
+        .footer-column ul {
+            list-style: none;
+            font-size: 20px;
+            line-height: 1.8;
+        }
+
+        .footer-column ul li a {
+            color: #fff;
+        }
+
+        .contact-info-item {
+            font-size: 20px;
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            margin-bottom: 8px;
+        }
+
+        .contact-info-item span.icon {
+            font-size: 30px;
+            margin-top: 2px;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.25);
+            padding-top: 12px;
+            font-size: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 10px;
+            font-size: 13px;
+        }
+
+        .social-icons span {
+            width: 22px;
+            height: 22px;
+            border-radius: 4px;
+            border: 1px solid #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+    </style>
+
+</head>
+<body>
+    <!-- HEADER -->
+<header>
+    <div class="container header-inner">
+
+        <!-- LOGO -->
+        <a href="#">
+            <img class="logo-img" src="logo.png" alt="">
+        </a>
+
+        <!-- NAV LINKS -->
+        <nav>
+            <a href="w-Home.html">Home</a>
+            <a href="w-service.html">Services</a>
+            <a href="w-portfolio.html">Portfolio</a>
+            <a href="w-aboutus.html">About Us</a>
+            <a href="w-contactus.html">Contact</a>
+        </nav>
+
+        <!-- SEARCH + PROFILE -->
+        <div class="header-right">
+
+            <!-- SEARCH BOX -->
+            <div class="search-box">
+                <input type="text" placeholder="Search">
+                <i class="bi bi-search search-icon"></i>
+            </div>
+
+            <!-- PROFILE ICON -->
+            <a href="w-signup.html" class="profile-icon">
+                <i class="bi bi-person-fill"></i>
+            </a>
+
+        </div>
+    </div>
+</header>
+
+   <div class="contact-section">
+
+    <h2 class="contact-title">CONTACT</h2>
+
+    <!-- TOP CONTACT INFO BOX -->
+   <div class="contact-info-box">
+
+    <div class="contact-col">
+        <h3>Address</h3>
+        <p><i class="bi bi-geo-alt-fill"></i> 8-2-686/DR/9, Banjara Hills,<br>Hyderabad, Telangana 500034</p>
+    </div>
+
+    <div class="contact-col">
+        <h3>Contact</h3>
+        <p><i class="bi bi-telephone-fill"></i> Phone: 076740 83778</p>
+        <p><i class="bi bi-envelope-fill"></i> Email: Bookingmyna@Gmail.Com</p>
+
+        <!-- Social Icons (Correct Position) -->
+        <div class="social-icons">
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-linkedin-in"></i>
+            <i class="fa-brands fa-instagram"></i>
+        </div>
+    </div>
+
+    <div class="contact-col">
+        <h3>Business Hours</h3>
+        <p><i class="bi bi-clock"></i> Mon - Fri   9:00 Am – 5:00 Pm</p>
+        <p><i class="bi bi-clock"></i> Saturday   8:00 Am – 4:00 Pm</p>
+        <p><i class="bi bi-clock"></i> Sunday    Closed</p>
+    </div>
+
+</div>
+
+    <!-- Reach Us -->
+    <h2 class="reach-title">Reach Us</h2>
+
+    <div class="reach-section">
+
+        <!-- Form -->
+        <form class="reach-form">
+            <div class="row">
+                <div class="col">
+                    <label>First Name</label>
+                    <input type="text" class="underline-input">
+                </div>
+
+                <div class="col">
+                    <label>Last Name</label>
+                    <input type="text" class="underline-input">
+                </div>
+            </div>
+
+            <label>Email*</label>
+            <input type="email" class="underline-input">
+
+            <label>Message</label>
+            <input type="text" class="underline-input">
+
+            <button class="send-btn">Send</button>
+        </form>
+
+        <!-- MAP -->
+        <div class="map-box">
+             <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d248849.84916296526!2d77.6309395!3d12.9539974!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1670c9b44e6d%3A0xf8dfc3e8517e4fe0!2sBengaluru%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1760536064756!5m2!1sen!2sin" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+
+    </div>
+
+</div>
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+        <div class="footer-top">
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Portfolio</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#">Mission</a></li>
+                    <li><a href="#">Integrations</a></li>
+                    <li><a href="#">Features</a></li>
+                    <li><a href="#">Pricing</a></li>
+                    <li><a href="#">Industries</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Other Links</h4>
+                <ul>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Testimonials</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Cancellation and Refund</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+
+           <div class="footer-column">
+    <h4>Contact Info</h4>
+
+    <div class="contact-info-item">
+        <i class="bi bi-geo-alt-fill contact-icon"></i>
+        <span>8-2-686/DR/9, Banjara Hills, Hyderabad, Telangana 500034</span>
+    </div>
+
+    <div class="contact-info-item">
+        <i class="bi bi-telephone-fill contact-icon"></i>
+        <span>+91-869-011-0011</span>
+    </div>
+
+    <div class="contact-info-item">
+        <i class="bi bi-envelope-fill contact-icon"></i>
+        <span>bookingmyna@gmail.com</span>
+    </div>
+</div>
+</div>
+
+
+        <div class="footer-bottom">
+            <div>© 2008–2025 Makeover booking service. All Rights Reserved</div>
+            <div class="social-icons">
+                <span>f</span>
+                <span>in</span>
+                <span>✉</span>
+                <span>▶</span>
+            </div>
+        </div>
+    </div>
+</footer>
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+ 
+</body>
+</html>
